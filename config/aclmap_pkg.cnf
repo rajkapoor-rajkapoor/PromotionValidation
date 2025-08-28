@@ -1,0 +1,4 @@
+#aclmap for package: PromotionValidation
+#Wed Jul 19 12:37:58 IST 2023
+AddRemoterServer=Internal
+ClusterCheck=Internal
